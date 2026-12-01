@@ -1,0 +1,110 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 155 36% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 155 36% 10%;
+
+    /* Signature NACOS Green & White Palette */
+    --primary: 150 82% 20%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 148 76% 32%;
+
+    --secondary: 148 38% 95%;
+    --secondary-foreground: 150 82% 20%;
+
+    --muted: 148 18% 96%;
+    --muted-foreground: 155 12% 40%;
+
+    --accent: 148 74% 34%;
+    --accent-foreground: 0 0% 100%;
+    --accent-soft: 148 52% 94%;
+
+    --gold: 150 70% 24%;
+    --gold-foreground: 150 82% 18%;
+    --gold-soft: 148 45% 93%;
+
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 148 20% 88%;
+    --input: 148 20% 84%;
+    --ring: 150 82% 20%;
+
+    --radius: 0.875rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans selection:bg-primary/15 selection:text-primary;
+  }
+}
+
+.nacos-studio-bg {
+  background:
+    radial-gradient(circle at 82% 28%, hsl(148 70% 42% / 0.10) 0%, transparent 45%),
+    radial-gradient(circle at 12% 75%, hsl(150 82% 20% / 0.06) 0%, transparent 40%),
+    linear-gradient(180deg, #ffffff 0%, #f5faf7 100%);
+}
+
+.nacos-green-band {
+  background: linear-gradient(
+    135deg,
+    hsl(152 84% 15%) 0%,
+    hsl(150 82% 20%) 55%,
+    hsl(146 74% 26%) 100%
+  );
+}
+
+.card-shadow {
+  box-shadow:
+    0 1px 2px hsl(150 82% 20% / 0.04),
+    0 10px 30px -10px hsl(150 82% 20% / 0.10);
+}
+
+.card-interactive {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.22s ease;
+}
+
+.card-interactive:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 4px 12px hsl(150 82% 20% / 0.06),
+    0 18px 38px -12px hsl(150 82% 20% / 0.16);
+}
+
+.video-showcase-shadow {
+  box-shadow:
+    0 24px 60px -16px hsl(150 82% 20% / 0.22),
+    0 0 0 1px hsl(150 40% 85%);
+}
+
+/* Custom sleek green scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(150 30% 80%);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(150 60% 35%);
+}
