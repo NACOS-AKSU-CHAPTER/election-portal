@@ -4,39 +4,39 @@
 
 @layer base {
   :root {
+    /* Clean Neutral Studio White + Ink + Authoritative NACOS Green */
     --background: 0 0% 100%;
-    --foreground: 155 36% 10%;
+    --foreground: 150 14% 11%;
 
     --card: 0 0% 100%;
-    --card-foreground: 155 36% 10%;
+    --card-foreground: 150 14% 11%;
 
-    /* Signature NACOS Green & White Palette */
-    --primary: 150 82% 20%;
+    --primary: 149 80% 21%;
     --primary-foreground: 0 0% 100%;
-    --primary-glow: 148 76% 32%;
+    --primary-glow: 148 70% 30%;
 
-    --secondary: 148 38% 95%;
-    --secondary-foreground: 150 82% 20%;
+    --secondary: 145 20% 95%;
+    --secondary-foreground: 149 80% 21%;
 
-    --muted: 148 18% 96%;
-    --muted-foreground: 155 12% 40%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 150 6% 42%;
 
-    --accent: 148 74% 34%;
+    --accent: 148 70% 32%;
     --accent-foreground: 0 0% 100%;
-    --accent-soft: 148 52% 94%;
+    --accent-soft: 145 28% 95%;
 
-    --gold: 150 70% 24%;
-    --gold-foreground: 150 82% 18%;
-    --gold-soft: 148 45% 93%;
+    --gold: 149 70% 24%;
+    --gold-foreground: 149 80% 18%;
+    --gold-soft: 145 25% 94%;
 
     --destructive: 0 72% 48%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 148 20% 88%;
-    --input: 148 20% 84%;
-    --ring: 150 82% 20%;
+    --border: 0 0% 90%;
+    --input: 0 0% 86%;
+    --ring: 149 80% 21%;
 
-    --radius: 0.875rem;
+    --radius: 0.75rem;
   }
 
   * {
@@ -53,47 +53,30 @@
 }
 
 .nacos-studio-bg {
-  background:
-    radial-gradient(circle at 82% 28%, hsl(148 70% 42% / 0.10) 0%, transparent 45%),
-    radial-gradient(circle at 12% 75%, hsl(150 82% 20% / 0.06) 0%, transparent 40%),
-    linear-gradient(180deg, #ffffff 0%, #f5faf7 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #fafafa 100%);
 }
 
 .nacos-green-band {
-  background: linear-gradient(
-    135deg,
-    hsl(152 84% 15%) 0%,
-    hsl(150 82% 20%) 55%,
-    hsl(146 74% 26%) 100%
-  );
+  background: #0a5c28;
 }
 
 .card-shadow {
-  box-shadow:
-    0 1px 2px hsl(150 82% 20% / 0.04),
-    0 10px 30px -10px hsl(150 82% 20% / 0.10);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 4px 16px -4px rgba(0, 0, 0, 0.05);
 }
 
 .card-interactive {
-  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
-    box-shadow 0.22s cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 0.22s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .card-interactive:hover {
-  transform: translateY(-3px);
-  box-shadow:
-    0 4px 12px hsl(150 82% 20% / 0.06),
-    0 18px 38px -12px hsl(150 82% 20% / 0.16);
+  transform: translateY(-2px);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05), 0 12px 28px -8px rgba(0, 0, 0, 0.09);
 }
 
 .video-showcase-shadow {
-  box-shadow:
-    0 24px 60px -16px hsl(150 82% 20% / 0.22),
-    0 0 0 1px hsl(150 40% 85%);
+  box-shadow: 0 20px 50px -15px rgba(0, 0, 0, 0.14);
 }
 
-/* Custom sleek green scrollbar */
 ::-webkit-scrollbar {
   width: 7px;
   height: 7px;
@@ -102,9 +85,9 @@
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: hsl(150 30% 80%);
+  background: #d4d4d8;
   border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: hsl(150 60% 35%);
+  background: #0a5c28;
 }

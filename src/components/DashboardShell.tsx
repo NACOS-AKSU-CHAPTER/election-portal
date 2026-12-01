@@ -295,7 +295,7 @@ export const DashboardShell: React.FC<DashboardShellProps> = ({
   );
 
   return (
-    <div className="min-h-screen flex bg-[#f6faf7]">
+    <div className="min-h-screen flex bg-[#fafafa]">
       {/* Desktop Sidebar */}
       <aside
         className={`hidden lg:flex lg:flex-col shrink-0 sticky top-0 h-screen transition-all duration-300 ${

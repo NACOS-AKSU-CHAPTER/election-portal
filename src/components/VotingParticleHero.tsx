@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from "react";
-import { Eye, Layers, Sparkles, Wand2 } from "lucide-react";
+import { Box, Eye, Layers, RefreshCw } from "lucide-react";
 
 interface Particle {
   x: number;
@@ -453,14 +453,14 @@ export const VotingParticleHero: React.FC<VotingParticleHeroProps> = ({
           title="Disperse & reform particles"
           className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-white/80 backdrop-blur-sm border border-primary/15 text-[11px] font-bold text-primary hover:bg-primary hover:text-white transition-colors"
         >
-          <Wand2 className="h-3 w-3" />
+          <RefreshCw className="h-3 w-3" />
           Burst
         </button>
 
-        <div className="inline-flex items-center rounded-full bg-white/80 backdrop-blur-sm border border-primary/15 p-0.5">
+        <div className="inline-flex items-center rounded-full bg-white/80 backdrop-blur-sm border border-border p-0.5">
           {(
             [
-              { id: "particles", label: "3D", icon: Sparkles },
+              { id: "particles", label: "3D", icon: Box },
               { id: "hybrid", label: "Holo", icon: Layers },
               { id: "artwork", label: "Art", icon: Eye },
             ] as const

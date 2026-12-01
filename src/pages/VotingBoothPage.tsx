@@ -12,7 +12,6 @@ import {
   GraduationCap,
   Lock,
   ShieldCheck,
-  Sparkles,
   Vote,
 } from "lucide-react";
 import { toast } from "sonner";
@@ -154,7 +153,7 @@ export const VotingBoothPage: React.FC = () => {
   const getDeptCode = (id: string) => departments.find((d) => d.id === id)?.code || "";
 
   return (
-    <div className="min-h-[calc(100vh-8rem)] bg-[#f6faf7] py-8 sm:py-10">
+    <div className="min-h-[calc(100vh-8rem)] bg-[#fafafa] py-8 sm:py-10">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-7">
         {/* NACOS Emerald Accredited Voter Pass Banner */}
         <div className="nacos-green-band text-white rounded-3xl p-6 sm:p-7 shadow-xl shadow-primary/15 flex flex-col md:flex-row md:items-center justify-between gap-5">
@@ -163,9 +162,8 @@ export const VotingBoothPage: React.FC = () => {
               <ShieldCheck className="h-7 w-7 text-white" />
             </div>
             <div>
-              <div className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-emerald-200">
-                <Sparkles className="h-3 w-3" />
-                Verified Accredited Voter Pass
+              <div className="text-[11px] font-mono uppercase tracking-wider text-emerald-200">
+                Accredited Voter Pass
               </div>
               <div className="text-xl font-extrabold mt-0.5 flex flex-wrap items-baseline gap-2">
                 <span>{voterSession.voter.full_name}</span>
